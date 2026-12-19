@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:python3.13-alpine@sha256:89c09631e3511a593475fcf7c2e1605c0112319a726c32657854088b095fb3b9
+FROM ghcr.io/astral-sh/uv:python3.13-alpine@sha256:e7bf1edaf7135c675040863f5c6a42bf7322992c0169623455eef570d6a40a10
 
 WORKDIR /code
 
